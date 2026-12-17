@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c6cpyddktwdfa"]
+
+[ext_resource type="Texture2D" uid="uid://dfq2uifq8bifk" path="res://kenney_tiny-dungeon/Tilemap/tilemap.png" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://bi4pjlgujqnt2" path="res://scripts/player.gd" id="1_g2els"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
+size = Vector2(15, 14)
+
+[node name="player" type="CharacterBody2D" unique_id=1432479732]
+script = ExtResource("1_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=211437127]
+position = Vector2(-9, -16)
+texture = ExtResource("1_3vyb7")
+centered = false
+region_enabled = true
+region_rect = Rect2(67, 136, 17, 17)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=582951781]
+position = Vector2(0, -7)
+shape = SubResource("RectangleShape2D_g2els")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1924975271]
+zoom = Vector2(3, 3)

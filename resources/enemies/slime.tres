@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dt0y0p3po77s3"]
+
+[ext_resource type="Script" uid="uid://tucmidl8ug72" path="res://scripts/enemy_data.gd" id="1_6pnpc"]
+[ext_resource type="Texture2D" uid="uid://dfq2uifq8bifk" path="res://kenney_tiny-dungeon/Tilemap/tilemap.png" id="2_wcmes"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wcmes"]
+atlas = ExtResource("2_wcmes")
+region = Rect2(0, 152, 16, 18)
+
+[resource]
+script = ExtResource("1_6pnpc")
+name = "Slime"
+texture = SubResource("AtlasTexture_wcmes")
+health = 20
+metadata/_custom_type_script = "uid://tucmidl8ug72"

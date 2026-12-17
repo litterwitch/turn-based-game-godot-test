@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dachi716toe2b"]
+
+[ext_resource type="Script" uid="uid://tucmidl8ug72" path="res://scripts/enemy_data.gd" id="1_heouu"]
+[ext_resource type="Texture2D" uid="uid://dfq2uifq8bifk" path="res://kenney_tiny-dungeon/Tilemap/tilemap.png" id="2_r7hpx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7hpx"]
+atlas = ExtResource("2_r7hpx")
+region = Rect2(50, 169, 18, 17)
+
+[resource]
+script = ExtResource("1_heouu")
+name = "Rat"
+texture = SubResource("AtlasTexture_r7hpx")
+health = 5
+damage = 3
+metadata/_custom_type_script = "uid://tucmidl8ug72"
